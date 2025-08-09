@@ -22,19 +22,19 @@ class SideBar extends Component {
     return (
       <SideBarContainer>
         <TabsContainer>
-          <Link to="/" style={{textDecoration: 'none'}}>
+          <Link to='/' style={{textDecoration: 'none'}}>
             <TabContainer>
               <IoHome />
               <TabHeading>Home</TabHeading>
             </TabContainer>
           </Link>
-          <Link to="/trending" style={{textDecoration: 'none'}}>
+          <Link to='/trending' style={{textDecoration: 'none'}}>
             <TabContainer>
               <IoMdTrendingUp />
               <TabHeading>Trending</TabHeading>
             </TabContainer>
           </Link>
-          <Link to="/gaming" style={{textDecoration: 'none'}}>
+          <Link to='/gaming' style={{textDecoration: 'none'}}>
             <TabContainer>
               <SiYoutubegaming />
               <TabHeading>Gaming</TabHeading>
@@ -45,16 +45,16 @@ class SideBar extends Component {
           <ContactUsHeading>CONTACT US</ContactUsHeading>
           <SocialMediaIconsContainer>
             <FacebookLogo
-              src="https://assets.ccbp.in/frontend/react-js/nxt-watch-facebook-logo-img.png"
-              alt="facebook logo"
+              src='https://assets.ccbp.in/frontend/react-js/nxt-watch-facebook-logo-img.png'
+              alt='facebook logo'
             />
             <TwitterLogo
-              src="https://assets.ccbp.in/frontend/react-js/nxt-watch-twitter-logo-img.png"
-              alt="twitter logo"
+              src='https://assets.ccbp.in/frontend/react-js/nxt-watch-twitter-logo-img.png'
+              alt='twitter logo'
             />
             <LinkedinLogo
-              src="https://assets.ccbp.in/frontend/react-js/nxt-watch-linked-in-logo-img.png"
-              alt="linked in logo"
+              src='https://assets.ccbp.in/frontend/react-js/nxt-watch-linked-in-logo-img.png'
+              alt='linked in logo'
             />
           </SocialMediaIconsContainer>
           <ContactUsPara>
